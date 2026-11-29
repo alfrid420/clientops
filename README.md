@@ -10,10 +10,10 @@ and the customer always knows where things stand.
 Engineer roles — it demonstrates requirements, acceptance criteria, customer
 journeys, decisions/blockers/assumptions and runbooks, not just code.
 
-**Live links:** _(fill in after deploy — parent handles GitHub + deploy)_
-- Frontend: _pending_
-- API: _pending_
-- API docs: _pending_ `/docs`
+**Live links:**
+- Frontend: https://clientops-pi.vercel.app (note: `clientops.vercel.app` is a different app owned by someone else — the `-pi` suffix is ours)
+- API: https://clientops-api.onrender.com
+- API docs: https://clientops-api.onrender.com `/docs`
 
 ## The demo story (2 minutes)
 
